@@ -88,7 +88,7 @@ jobs:
           test -x "$app/BladesAndHexes"
           test -s "$app/BladesAndHexes.pck"
           test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$app/Info.plist")" = 'com.tonaris.bladesandhexes'
-          xcrun lipo -verify_arch arm64 "$app/BladesAndHexes"
+          xcrun lipo "$app/BladesAndHexes" -verify_arch arm64
           mkdir -p "$out/package/Payload" "$GITHUB_WORKSPACE/build/ios"
           ditto "$app" "$out/package/Payload/BladesAndHexes.app"
           archive="$GITHUB_WORKSPACE/build/ios/BladesAndHexes.ipa"
