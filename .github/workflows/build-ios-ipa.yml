@@ -2,6 +2,15 @@ name: Build unsigned iOS IPA
 
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: macOS runner for this build
+        type: choice
+        required: true
+        default: macos-latest
+        options:
+          - macos-latest
+          - macos-26-intel
   push:
     branches: [main]
 
@@ -14,7 +23,7 @@ concurrency:
 
 jobs:
   build-ios:
-    runs-on: macos-latest
+    runs-on: ${{ inputs.runner || 'macos-latest' }}
     timeout-minutes: 30
     env:
       GODOT_VERSION: 4.3-stable
