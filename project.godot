@@ -1,0 +1,82 @@
+; Godot 4.3+ editor configuration.
+config_version=5
+
+[application]
+config/name="萬神紀元：刃與咒"
+run/main_scene="res://scenes/native/Pantheon.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/use_custom_user_dir=true
+config/custom_user_dir_name="PantheonMobile"
+config/pantheon_mobile_preview=true
+config/icon="res://assets/pantheon-native/app-icon.png"
+
+[autoload]
+GameDatabase="*res://scripts/native/GameDatabase.gd"
+AncientHeroRegistry="*res://scripts/native/AncientHeroRegistry.gd"
+AncientHeroManager="*res://scripts/native/AncientHeroManager.gd"
+SaveManager="*res://scripts/native/SaveManager.gd"
+ClassRegistry="*res://scripts/core/ClassRegistry.gd"
+CombatManager="*res://scripts/core/CombatManager.gd"
+
+[display]
+window/size/mode=0
+window/size/mode.ios=3
+window/size/mode.web=0
+window/stretch/aspect="expand"
+window/size/viewport_width=1600
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/handheld/orientation=4
+
+[rendering]
+viewport/hdr_2d=false
+viewport/hdr_2d.web=false
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+renderer/rendering_method.web="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/canvas_textures/default_texture_filter=1
+anti_aliasing/quality/msaa_2d=0
+environment/defaults/default_clear_color=Color(0.016, 0.012, 0.021, 1)
+
+[input_devices]
+pointing/emulate_touch_from_mouse=false
+pointing/emulate_mouse_from_touch=true
+
+[input]
+move_up={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":87), Object(InputEventKey,"keycode":4194320)]
+}
+move_down={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":83), Object(InputEventKey,"keycode":4194322)]
+}
+move_left={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":65), Object(InputEventKey,"keycode":4194319)]
+}
+move_right={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":68), Object(InputEventKey,"keycode":4194321)]
+}
+attack={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":74), Object(InputEventMouseButton,"button_index":1)]
+}
+skill_1={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":75), Object(InputEventKey,"physical_keycode":49)]
+}
+skill_2={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":76), Object(InputEventKey,"physical_keycode":50)]
+}
+dash={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":32)]
+}
+reset_arena={
+"deadzone": 0.25,
+"events": [Object(InputEventKey,"physical_keycode":82)]
+}

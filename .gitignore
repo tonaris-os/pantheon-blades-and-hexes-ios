@@ -1,0 +1,12 @@
+.godot/
+build/
+*.ipa
+*.ipa.sha256
+*.xcarchive
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
+*.partial
+*.swp

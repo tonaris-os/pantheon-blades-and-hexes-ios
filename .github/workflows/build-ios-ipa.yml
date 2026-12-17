@@ -1,0 +1,100 @@
+name: Build unsigned iOS IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    env:
+      GODOT_VERSION: 4.3-stable
+    steps:
+      - name: Check out the mobile project
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install official Godot and iOS templates
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/godot-tools"
+          mkdir -p "$work"
+          cd "$work"
+          release="https://github.com/godotengine/godot-builds/releases/download/$GODOT_VERSION"
+          editor="Godot_v${GODOT_VERSION}_macos.universal.zip"
+          templates="Godot_v${GODOT_VERSION}_export_templates.tpz"
+          for name in "$editor" "$templates" SHA512-SUMS.txt; do
+            curl --fail --location --retry 3 --silent --show-error "$release/$name" -o "$name"
+          done
+          for name in "$editor" "$templates"; do
+            awk -v file="$name" '$2 == file || $2 == "*"file {print; found=1} END {if (!found) exit 1}' SHA512-SUMS.txt | shasum -a 512 -c
+          done
+          ditto -x -k "$editor" "$work"
+          template_dir="$HOME/Library/Application Support/Godot/export_templates/4.3.stable"
+          mkdir -p "$template_dir"
+          unzip -p "$templates" templates/ios.zip > "$template_dir/ios.zip"
+          unzip -tq "$template_dir/ios.zip"
+          "$work/Godot.app/Contents/MacOS/Godot" --version
+          xcodebuild -version
+
+      - name: Import assets and validate the game
+        shell: bash
+        run: |
+          set -euo pipefail
+          godot="$RUNNER_TEMP/godot-tools/Godot.app/Contents/MacOS/Godot"
+          "$godot" --headless --path "$GITHUB_WORKSPACE" --editor --import 2>&1 | tee "$RUNNER_TEMP/godot-import.log"
+          if grep -E 'SCRIPT ERROR|Parse Error|^ERROR:' "$RUNNER_TEMP/godot-import.log"; then exit 1; fi
+          for suite in TempleLobbySmoke CharacterMotionSmoke DarkMagicSmoke AncientHeroSmoke HeroPartySmoke MobileWorldSmoke; do
+            "$godot" --headless --path "$GITHUB_WORKSPACE" --quit-after 1200 "res://tests/pantheon/$suite.tscn" 2>&1 | tee "$RUNNER_TEMP/$suite.log"
+            if grep -E 'SCRIPT ERROR|Parse Error|^ERROR:' "$RUNNER_TEMP/$suite.log"; then exit 1; fi
+          done
+
+      - name: Export the Xcode project and build unsigned device app
+        shell: bash
+        run: |
+          set -euo pipefail
+          godot="$RUNNER_TEMP/godot-tools/Godot.app/Contents/MacOS/Godot"
+          out="$RUNNER_TEMP/pantheon-ios"
+          mkdir -p "$out/xcode" "$out/products"
+          "$godot" --headless --path "$GITHUB_WORKSPACE" --export-release iOS "$out/xcode/BladesAndHexes.ipa" 2>&1 | tee "$RUNNER_TEMP/godot-ios-export.log"
+          project="$out/xcode/BladesAndHexes.xcodeproj"
+          test -f "$project/project.pbxproj"
+          xcodebuild -project "$project" -scheme BladesAndHexes -configuration Release \
+            -sdk iphoneos -destination "generic/platform=iOS" -derivedDataPath "$out/DerivedData" \
+            CONFIGURATION_BUILD_DIR="$out/products" ARCHS=arm64 ONLY_ACTIVE_ARCH=NO \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" PROVISIONING_PROFILE_SPECIFIER="" build
+          app="$out/products/BladesAndHexes.app"
+          test -x "$app/BladesAndHexes"
+          test -s "$app/BladesAndHexes.pck"
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$app/Info.plist")" = 'com.tonaris.bladesandhexes'
+          xcrun lipo -verify_arch arm64 "$app/BladesAndHexes"
+          mkdir -p "$out/package/Payload" "$GITHUB_WORKSPACE/build/ios"
+          ditto "$app" "$out/package/Payload/BladesAndHexes.app"
+          archive="$GITHUB_WORKSPACE/build/ios/BladesAndHexes.ipa"
+          ditto -c -k --keepParent "$out/package/Payload" "$archive"
+          unzip -tq "$archive"
+          cd "$GITHUB_WORKSPACE/build/ios"
+          shasum -a 256 BladesAndHexes.ipa > BladesAndHexes.ipa.sha256
+
+      - name: Upload IPA and checksum
+        uses: actions/upload-artifact@v4
+        with:
+          name: BladesAndHexes-iOS-unsigned
+          path: |
+            build/ios/BladesAndHexes.ipa
+            build/ios/BladesAndHexes.ipa.sha256
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0

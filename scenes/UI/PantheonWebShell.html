@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>$GODOT_PROJECT_NAME</title>
+  <style>
+    html, body { margin: 0; background: #0c171d; color: #f1e9d7; overflow: hidden; }
+    #game {
+      position: fixed;
+      inset: 0 0 auto;
+      height: 100vh;
+      height: var(--pantheon-height, 100dvh);
+      box-sizing: border-box;
+      padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    }
+    #canvas { display: block; width: 100%; height: 100%; outline: none; touch-action: pinch-zoom; }
+    #character-name {
+      position: absolute;
+      z-index: 2;
+      margin: 0;
+      padding: 0 11px;
+      box-sizing: border-box;
+      border: 1px solid #896843;
+      border-radius: 6px;
+      background: linear-gradient(170deg, #2a1e24e8, #180f18cc);
+      color: #ecddc6;
+      caret-color: #ffe2a9;
+      font: 16px/1.2 system-ui, sans-serif;
+    }
+    #character-name::placeholder { color: #ae987e; }
+    #character-name:focus { border-color: #e8c78b; outline: none; }
+    #status {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      align-content: center;
+      justify-items: center;
+      gap: 18px;
+      padding: 24px;
+      background: #0c171d;
+      text-align: center;
+      font: 16px/1.5 system-ui, sans-serif;
+    }
+    #status-progress { width: min(72vw, 440px); accent-color: #c79e5b; }
+    #status-progress[hidden] { display: none; }
+  </style>
+  $GODOT_HEAD_INCLUDE
+</head>
+<body>
+  <main id="game">
+    <canvas id="canvas" aria-label="萬神紀元：刃與咒"></canvas>
+    <input id="character-name" aria-label="角色名稱" placeholder="刻寫英靈之名" maxlength="16" enterkeyhint="go" autocomplete="off" hidden>
+    <div id="status" role="status">
+      <span id="status-text">正在載入萬神紀元…</span>
+      <progress id="status-progress"></progress>
+    </div>
+  </main>
+  <noscript>請啟用 JavaScript 以進入遊戲。</noscript>
+  <script src="$GODOT_URL"></script>
+  <script>
+    const GODOT_CONFIG = $GODOT_CONFIG;
+    const GODOT_THREADS_ENABLED = $GODOT_THREADS_ENABLED;
+    const game = document.getElementById('game');
+    const canvas = document.getElementById('canvas');
+    const characterName = document.getElementById('character-name');
+    const status = document.getElementById('status');
+    const message = document.getElementById('status-text');
+    const progress = document.getElementById('status-progress');
+
+    window.pantheonDisplay = {
+      get width() { return canvas.getBoundingClientRect().width; },
+      get height() { return canvas.getBoundingClientRect().height; },
+      get touch() { return navigator.maxTouchPoints > 0 && matchMedia('(any-pointer: coarse)').matches; },
+      useGameTouch(enabled) { canvas.style.touchAction = enabled ? 'none' : 'pinch-zoom'; },
+      toggleFullscreen() {
+        const pending = document.fullscreenElement ? document.exitFullscreen?.() : game.requestFullscreen?.();
+        pending?.catch(() => {});
+      },
+    };
+
+    window.pantheonLobbyName = {
+      notify: null,
+      get focused() { return document.activeElement === characterName; },
+      readValue() { return characterName.value; },
+      setValue(value) { characterName.value = value; },
+      show(x, y, width, height) {
+        const bounds = canvas.getBoundingClientRect();
+        characterName.style.left = `${canvas.offsetLeft + x * bounds.width}px`;
+        characterName.style.top = `${canvas.offsetTop + y * bounds.height}px`;
+        characterName.style.width = `${width * bounds.width}px`;
+        characterName.style.height = `${height * bounds.height}px`;
+        characterName.hidden = false;
+      },
+      hide() { characterName.hidden = true; },
+    };
+    characterName.addEventListener('input', () => window.pantheonLobbyName.notify?.('input', characterName.value));
+    characterName.addEventListener('blur', () => window.pantheonLobbyName.notify?.('blur'));
+    characterName.addEventListener('keydown', event => {
+      if (event.key === 'Enter' && !event.isComposing) {
+        event.preventDefault();
+        window.pantheonLobbyName.notify?.('submit');
+      }
+    });
+
+    function resizeCanvas() {
+      const viewport = window.visualViewport;
+      const height = viewport && Math.abs(viewport.scale - 1) < 0.01
+        ? Math.min(window.innerHeight, viewport.height)
+        : window.innerHeight;
+      game.style.setProperty('--pantheon-height', `${height}px`);
+      const bounds = canvas.getBoundingClientRect();
+      const pixelBudget = 1920 * 1080;
+      const density = Math.min(window.devicePixelRatio || 1, 1.25, Math.sqrt(pixelBudget / Math.max(1, bounds.width * bounds.height)));
+      const width = Math.max(1, Math.round(bounds.width * density));
+      const pixels = Math.max(1, Math.round(bounds.height * density));
+      if (canvas.width !== width) canvas.width = width;
+      if (canvas.height !== pixels) canvas.height = pixels;
+    }
+
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas);
+    document.addEventListener('fullscreenchange', resizeCanvas);
+    window.visualViewport?.addEventListener('resize', resizeCanvas);
+    new ResizeObserver(resizeCanvas).observe(canvas);
+
+    function showError(error) {
+      progress.hidden = true;
+      message.textContent = `無法啟動遊戲。${error.message || error}`;
+      console.error(error);
+    }
+
+    const missing = Engine.getMissingFeatures({ threads: GODOT_THREADS_ENABLED });
+    if (missing.length) {
+      showError(`瀏覽器缺少 ${missing.join('、')}`);
+    } else {
+      new Engine(GODOT_CONFIG).startGame({
+        canvas,
+        canvasResizePolicy: 0,
+        onProgress(current, total) {
+          if (total > 0) {
+            progress.max = total;
+            progress.value = current;
+          }
+        },
+      }).then(() => status.remove(), showError);
+    }
+  </script>
+</body>
+</html>

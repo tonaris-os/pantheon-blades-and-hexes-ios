@@ -1,0 +1,5802 @@
+[
+  {
+    "id": "ancient-1",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 0,
+    "weapon": "glaive",
+    "weaponName": "青龍偃月刀",
+    "armor": "#287e62",
+    "trim": "#e4b763",
+    "skin": "#9c6d56",
+    "head": 1,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 4,
+    "stitch": [
+      1,
+      0,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#e3b287",
+    "grade": "legendary",
+    "line": "義旗在此，青龍隨我破陣。",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-2",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 1,
+    "weapon": "halberd",
+    "weaponName": "方天畫戟",
+    "armor": "#781f36",
+    "trim": "#e4b763",
+    "skin": "#e8b58b",
+    "head": 2,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 1,
+    "stitch": [
+      2,
+      0,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#e6b281",
+    "grade": "legendary",
+    "line": "畫戟所向，何人敢守？",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-3",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 2,
+    "weapon": "spear",
+    "weaponName": "白龍銀槍",
+    "armor": "#6b97be",
+    "trim": "#e4b763",
+    "skin": "#c38e6f",
+    "head": 3,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 5,
+    "stitch": [
+      3,
+      0,
+      0
+    ],
+    "scale": 1.11,
+    "aura": "#e9b37a",
+    "grade": "legendary",
+    "line": "白騎已至，且隨我貫陣。",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-4",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 3,
+    "weapon": "glaive",
+    "weaponName": "繡紋月刃",
+    "armor": "#3d8880",
+    "trim": "#ddd8bf",
+    "skin": "#e8b58b",
+    "head": 1,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 2,
+    "stitch": [
+      4,
+      0,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#ecb373",
+    "grade": "legendary",
+    "line": "「請舉起你的旗。白起將以合圍截擊印證軍陣。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-5",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 4,
+    "weapon": "gun",
+    "weaponName": "三段火銃",
+    "armor": "#a83e35",
+    "trim": "#83d9d0",
+    "skin": "#e8b58b",
+    "head": 4,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 6,
+    "stitch": [
+      5,
+      0,
+      0
+    ],
+    "scale": 1.01,
+    "aura": "#eeb56c",
+    "grade": "legendary",
+    "line": "列陣，讓這一聲照亮戰場。",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-6",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 5,
+    "weapon": "dual",
+    "weaponName": "長太刀與脇差",
+    "armor": "#343253",
+    "trim": "#e4b763",
+    "skin": "#c38e6f",
+    "head": 5,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 3,
+    "stitch": [
+      6,
+      0,
+      0
+    ],
+    "scale": 1.06,
+    "aura": "#f1b665",
+    "grade": "legendary",
+    "line": "心若止水，雙刃自有去路。",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-7",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 6,
+    "weapon": "spear",
+    "weaponName": "蜻蛉切",
+    "armor": "#292c46",
+    "trim": "#d099ba",
+    "skin": "#9c6d56",
+    "head": 2,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 0,
+    "stitch": [
+      0,
+      1,
+      0
+    ],
+    "scale": 1.11,
+    "aura": "#f4b85e",
+    "grade": "legendary",
+    "line": "長槍立於此，毋須再退。",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-8",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 7,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#448735",
+    "trim": "#ddd8bf",
+    "skin": "#9c6d56",
+    "head": 6,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 4,
+    "stitch": [
+      1,
+      1,
+      0
+    ],
+    "scale": 0.96,
+    "aura": "#f7ba56",
+    "grade": "legendary",
+    "line": "「請舉起你的旗。李舜臣將以龜船齊射印證海陣。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-9",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 8,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#4ca13c",
+    "trim": "#d099ba",
+    "skin": "#9c6d56",
+    "head": 1,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 1,
+    "stitch": [
+      2,
+      1,
+      0
+    ],
+    "scale": 1.01,
+    "aura": "#fad99d",
+    "grade": "legendary",
+    "line": "「騎射未央。成吉思汗應召，以草原合圍為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-10",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 9,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#a07e2c",
+    "trim": "#83d9d0",
+    "skin": "#d9ae8a",
+    "head": 6,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 5,
+    "stitch": [
+      3,
+      1,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#fcda96",
+    "grade": "legendary",
+    "line": "「聽見木蘭的誓言嗎？花木蘭已至，代父持戟即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-11",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 10,
+    "weapon": "gun",
+    "weaponName": "鍊成火銃",
+    "armor": "#2f8c6c",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 4,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 2,
+    "stitch": [
+      4,
+      1,
+      0
+    ],
+    "scale": 1.11,
+    "aura": "#7eaee0",
+    "grade": "heroic",
+    "line": "「項羽在此。以兵法護陣，以項羽・震火破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-12",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 11,
+    "weapon": "glaive",
+    "weaponName": "繡紋月刃",
+    "armor": "#257c55",
+    "trim": "#c89569",
+    "skin": "#e8b58b",
+    "head": 5,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 6,
+    "stitch": [
+      5,
+      1,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#77afe3",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。韓信將以韓信・破陣印證突擊。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-13",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 12,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#513697",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 0,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 3,
+    "stitch": [
+      6,
+      1,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#e671c4",
+    "grade": "heroic",
+    "line": "「護持未央。岳飛應召，以岳飛・鐵壁為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-14",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 13,
+    "weapon": "fan",
+    "weaponName": "玄紋羽扇",
+    "armor": "#547584",
+    "trim": "#83d9d0",
+    "skin": "#d9ae8a",
+    "head": 6,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 0,
+    "stitch": [
+      0,
+      2,
+      0
+    ],
+    "scale": 1.06,
+    "aura": "#e9ca6a",
+    "grade": "legendary",
+    "line": "借此陣風，且聽羽扇一令。",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-15",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 14,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#755920",
+    "trim": "#ddd8bf",
+    "skin": "#d9ae8a",
+    "head": 2,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 4,
+    "stitch": [
+      1,
+      2,
+      0
+    ],
+    "scale": 1.11,
+    "aura": "#79ec63",
+    "grade": "heroic",
+    "line": "「周瑜在此。以精準護陣，以周瑜・穿雲破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-16",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 15,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#4956a0",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 6,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 1,
+    "stitch": [
+      2,
+      2,
+      0
+    ],
+    "scale": 0.96,
+    "aura": "#ee5ce0",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。孫策將以孫策・引雷印證元素。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-17",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 16,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#422684",
+    "trim": "#c89569",
+    "skin": "#c38e6f",
+    "head": 2,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 5,
+    "stitch": [
+      3,
+      2,
+      0
+    ],
+    "scale": 1.01,
+    "aura": "#f1548f",
+    "grade": "heroic",
+    "line": "「續戰未央。張飛應召，以張飛・回春為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-18",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 17,
+    "weapon": "staff",
+    "weaponName": "符文法杖",
+    "armor": "#426ca0",
+    "trim": "#d099ba",
+    "skin": "#d9ae8a",
+    "head": 5,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 2,
+    "stitch": [
+      4,
+      2,
+      0
+    ],
+    "scale": 1.06,
+    "aura": "#f09af4",
+    "grade": "heroic",
+    "line": "「聽見鼓舞的誓言嗎？黃忠已至，黃忠・破邪即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-19",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 18,
+    "weapon": "daggers",
+    "weaponName": "成對短刃",
+    "armor": "#a19d40",
+    "trim": "#c89569",
+    "skin": "#e8b58b",
+    "head": 0,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 6,
+    "stitch": [
+      5,
+      2,
+      0
+    ],
+    "scale": 1.11,
+    "aura": "#93f7bf",
+    "grade": "heroic",
+    "line": "「馬超在此。以奇襲護陣，以馬超・影擊破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-20",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-00.webp",
+    "row": 19,
+    "weapon": "glaive",
+    "weaponName": "繡紋月刃",
+    "armor": "#458097",
+    "trim": "#e4b763",
+    "skin": "#c38e6f",
+    "head": 6,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 3,
+    "stitch": [
+      6,
+      2,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#e88cfa",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。孫尚香將以孫尚香・崩城印證攻勢。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-21",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 0,
+    "weapon": "relic",
+    "weaponName": "咒火祭器",
+    "armor": "#4b75a0",
+    "trim": "#c89569",
+    "skin": "#d9ae8a",
+    "head": 4,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 0,
+    "stitch": [
+      0,
+      3,
+      0
+    ],
+    "scale": 1.01,
+    "aura": "#fc85eb",
+    "grade": "heroic",
+    "line": "「牽制未央。穆桂英應召，以穆桂英・蝕陣為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-22",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 1,
+    "weapon": "gun",
+    "weaponName": "鍊成火銃",
+    "armor": "#2c3775",
+    "trim": "#ddd8bf",
+    "skin": "#c38e6f",
+    "head": 6,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 4,
+    "stitch": [
+      1,
+      3,
+      0
+    ],
+    "scale": 1.06,
+    "aura": "#e06e9e",
+    "grade": "heroic",
+    "line": "「聽見兵法的誓言嗎？李靖已至，李靖・震火即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-23",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 2,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#4a90a1",
+    "trim": "#c89569",
+    "skin": "#9c6d56",
+    "head": 0,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 1,
+    "stitch": [
+      2,
+      3,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#e267e3",
+    "grade": "heroic",
+    "line": "「秦瓊在此。以突擊護陣，以秦瓊・破陣破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-24",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 3,
+    "weapon": "glaive",
+    "weaponName": "繡紋月刃",
+    "armor": "#788738",
+    "trim": "#e4b763",
+    "skin": "#9c6d56",
+    "head": 2,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 5,
+    "stitch": [
+      3,
+      3,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#61dde6",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。尉遲敬德將以尉遲敬德・鐵壁印證護持。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-25",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 4,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#387451",
+    "trim": "#e4b763",
+    "skin": "#d9ae8a",
+    "head": 2,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 2,
+    "stitch": [
+      4,
+      3,
+      0
+    ],
+    "scale": 1.01,
+    "aura": "#905ae9",
+    "grade": "heroic",
+    "line": "「行軍未央。李廣應召，以李廣・疾襲為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-26",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 5,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#6d6e25",
+    "trim": "#d099ba",
+    "skin": "#d9ae8a",
+    "head": 5,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 6,
+    "stitch": [
+      5,
+      3,
+      0
+    ],
+    "scale": 1.06,
+    "aura": "#52e5ec",
+    "grade": "heroic",
+    "line": "「聽見精準的誓言嗎？霍去病已至，霍去病・穿雲即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-27",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 6,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#35802b",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 5,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 3,
+    "stitch": [
+      6,
+      3,
+      0
+    ],
+    "scale": 1.11,
+    "aura": "#9697ee",
+    "grade": "heroic",
+    "line": "「衛青在此。以元素護陣，以衛青・引雷破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-28",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 7,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#3a6280",
+    "trim": "#c89569",
+    "skin": "#c38e6f",
+    "head": 5,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 0,
+    "stitch": [
+      0,
+      4,
+      0
+    ],
+    "scale": 0.96,
+    "aura": "#f190b5",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。班超將以班超・回春印證續戰。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-29",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 8,
+    "weapon": "staff",
+    "weaponName": "符文法杖",
+    "armor": "#454d97",
+    "trim": "#c89569",
+    "skin": "#e8b58b",
+    "head": 1,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 4,
+    "stitch": [
+      1,
+      4,
+      0
+    ],
+    "scale": 1.01,
+    "aura": "#f49a89",
+    "grade": "heroic",
+    "line": "「鼓舞未央。戚繼光應召，以戚繼光・破邪為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-30",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 9,
+    "weapon": "daggers",
+    "weaponName": "成對短刃",
+    "armor": "#459474",
+    "trim": "#e4b763",
+    "skin": "#d9ae8a",
+    "head": 1,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 1,
+    "stitch": [
+      2,
+      4,
+      0
+    ],
+    "scale": 1.06,
+    "aura": "#f082f7",
+    "grade": "heroic",
+    "line": "「聽見奇襲的誓言嗎？鄭成功已至，鄭成功・影擊即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-31",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 10,
+    "weapon": "axe",
+    "weaponName": "長柄戰斧",
+    "armor": "#60379b",
+    "trim": "#83d9d0",
+    "skin": "#9c6d56",
+    "head": 3,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 5,
+    "stitch": [
+      3,
+      4,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#fae47a",
+    "grade": "heroic",
+    "line": "「武田信玄在此。以攻勢護陣，以武田信玄・崩城破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-32",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 11,
+    "weapon": "glaive",
+    "weaponName": "繡紋月刃",
+    "armor": "#3c429c",
+    "trim": "#d099ba",
+    "skin": "#d9ae8a",
+    "head": 3,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 2,
+    "stitch": [
+      4,
+      4,
+      0
+    ],
+    "scale": 0.96,
+    "aura": "#fcae73",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。上杉謙信將以上杉謙信・蝕陣印證牽制。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-33",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 12,
+    "weapon": "gun",
+    "weaponName": "鍊成火銃",
+    "armor": "#7d8028",
+    "trim": "#83d9d0",
+    "skin": "#d9ae8a",
+    "head": 2,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 6,
+    "stitch": [
+      5,
+      4,
+      0
+    ],
+    "scale": 1.01,
+    "aura": "#5e92e0",
+    "grade": "heroic",
+    "line": "「兵法未央。真田幸村應召，以真田幸村・震火為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-34",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 13,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#438031",
+    "trim": "#c89569",
+    "skin": "#d9ae8a",
+    "head": 3,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 3,
+    "stitch": [
+      6,
+      4,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#9357e3",
+    "grade": "heroic",
+    "line": "「聽見突擊的誓言嗎？立花誾千代已至，立花誾千代・破陣即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-35",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 14,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#64863b",
+    "trim": "#e4b763",
+    "skin": "#c38e6f",
+    "head": 4,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 0,
+    "stitch": [
+      0,
+      5,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#6b51e6",
+    "grade": "heroic",
+    "line": "「巴御前在此。以護持護陣，以巴御前・鐵壁破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-36",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 15,
+    "weapon": "glaive",
+    "weaponName": "繡紋月刃",
+    "armor": "#516f38",
+    "trim": "#e4b763",
+    "skin": "#d9ae8a",
+    "head": 6,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 4,
+    "stitch": [
+      1,
+      5,
+      0
+    ],
+    "scale": 0.96,
+    "aura": "#b093e9",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。源義經將以源義經・疾襲印證行軍。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-37",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 16,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#5a7929",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 4,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 1,
+    "stitch": [
+      2,
+      5,
+      0
+    ],
+    "scale": 1.01,
+    "aura": "#a68cec",
+    "grade": "heroic",
+    "line": "「精準未央。弁慶應召，以弁慶・穿雲為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-38",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 17,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#232870",
+    "trim": "#ddd8bf",
+    "skin": "#e8b58b",
+    "head": 6,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 5,
+    "stitch": [
+      3,
+      5,
+      0
+    ],
+    "scale": 1.06,
+    "aura": "#eee486",
+    "grade": "heroic",
+    "line": "「聽見元素的誓言嗎？北條時宗已至，北條時宗・引雷即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-39",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 18,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#4d739c",
+    "trim": "#d099ba",
+    "skin": "#9c6d56",
+    "head": 2,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 2,
+    "stitch": [
+      4,
+      5,
+      0
+    ],
+    "scale": 1.11,
+    "aura": "#f1bf7f",
+    "grade": "heroic",
+    "line": "「伊達政宗在此。以續戰護陣，以伊達政宗・回春破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-40",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-01.webp",
+    "row": 19,
+    "weapon": "glaive",
+    "weaponName": "繡紋月刃",
+    "armor": "#359158",
+    "trim": "#83d9d0",
+    "skin": "#e8b58b",
+    "head": 5,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 6,
+    "stitch": [
+      5,
+      5,
+      0
+    ],
+    "scale": 0.96,
+    "aura": "#f478b6",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。服部半藏將以服部半藏・破邪印證鼓舞。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-41",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 0,
+    "weapon": "daggers",
+    "weaponName": "成對短刃",
+    "armor": "#397a59",
+    "trim": "#c89569",
+    "skin": "#9c6d56",
+    "head": 0,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 3,
+    "stitch": [
+      6,
+      5,
+      0
+    ],
+    "scale": 1.01,
+    "aura": "#f77099",
+    "grade": "heroic",
+    "line": "「奇襲未央。金庾信應召，以金庾信・影擊為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-42",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 1,
+    "weapon": "axe",
+    "weaponName": "長柄戰斧",
+    "armor": "#2b7331",
+    "trim": "#ddd8bf",
+    "skin": "#d9ae8a",
+    "head": 2,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 0,
+    "stitch": [
+      0,
+      6,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#fa69c5",
+    "grade": "heroic",
+    "line": "「聽見攻勢的誓言嗎？廣開土王已至，廣開土王・崩城即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-43",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 2,
+    "weapon": "relic",
+    "weaponName": "咒火祭器",
+    "armor": "#447035",
+    "trim": "#ddd8bf",
+    "skin": "#9c6d56",
+    "head": 4,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 4,
+    "stitch": [
+      1,
+      6,
+      0
+    ],
+    "scale": 1.11,
+    "aura": "#fc61ed",
+    "grade": "heroic",
+    "line": "「乙支文德在此。以牽制護陣，以乙支文德・蝕陣破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-44",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 3,
+    "weapon": "glaive",
+    "weaponName": "繡紋月刃",
+    "armor": "#2f288d",
+    "trim": "#83d9d0",
+    "skin": "#d9ae8a",
+    "head": 3,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 1,
+    "stitch": [
+      2,
+      6,
+      0
+    ],
+    "scale": 0.96,
+    "aura": "#98e04f",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。陳興道將以陳興道・震火印證兵法。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-45",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 4,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#4b8641",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 5,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 5,
+    "stitch": [
+      3,
+      6,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#e38fc5",
+    "grade": "heroic",
+    "line": "「突擊未央。徵側應召，以徵側・破陣為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-46",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 5,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#376a75",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 0,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 2,
+    "stitch": [
+      4,
+      6,
+      0
+    ],
+    "scale": 1.25,
+    "aura": "#e6d089",
+    "grade": "heroic",
+    "line": "「聽見護持的誓言嗎？徵貳已至，徵貳・鐵壁即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-47",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 6,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#288648",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 6,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 6,
+    "stitch": [
+      5,
+      6,
+      0
+    ],
+    "scale": 1.11,
+    "aura": "#e98382",
+    "grade": "heroic",
+    "line": "「阮惠在此。以行軍護陣，以阮惠・疾襲破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-48",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 7,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#2ca137",
+    "trim": "#83d9d0",
+    "skin": "#d9ae8a",
+    "head": 3,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 3,
+    "stitch": [
+      6,
+      6,
+      0
+    ],
+    "scale": 0.96,
+    "aura": "#ec7c8d",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。蘇利耶跋摩二世將以蘇利耶跋摩二世・穿雲印證精準。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-49",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 8,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#2c5086",
+    "trim": "#c89569",
+    "skin": "#c38e6f",
+    "head": 5,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 0,
+    "stitch": [
+      0,
+      0,
+      1
+    ],
+    "scale": 1.01,
+    "aura": "#bbee75",
+    "grade": "heroic",
+    "line": "「元素未央。札木合應召，以札木合・引雷為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-50",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 9,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#3e548e",
+    "trim": "#c89569",
+    "skin": "#e8b58b",
+    "head": 2,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 4,
+    "stitch": [
+      1,
+      0,
+      1
+    ],
+    "scale": 1.06,
+    "aura": "#a0f16e",
+    "grade": "heroic",
+    "line": "「聽見續戰的誓言嗎？速不台已至，速不台・回春即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-51",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 10,
+    "weapon": "spear",
+    "weaponName": "日輪長矛",
+    "armor": "#4b81ab",
+    "trim": "#e4b763",
+    "skin": "#c38e6f",
+    "head": 3,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 2,
+    "stitch": [
+      2,
+      0,
+      1
+    ],
+    "scale": 1.11,
+    "aura": "#f4c266",
+    "grade": "legendary",
+    "line": "前行，讓前方成為新的地平線。",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-52",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 11,
+    "weapon": "shield",
+    "weaponName": "桂冠短劍與鷹盾",
+    "armor": "#913a43",
+    "trim": "#83d9d0",
+    "skin": "#e8b58b",
+    "head": 7,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 6,
+    "stitch": [
+      3,
+      0,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#f7c45f",
+    "grade": "legendary",
+    "line": "整列而行，勝勢就在陣前。",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-53",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 12,
+    "weapon": "spear",
+    "weaponName": "赤披長矛與圓盾",
+    "armor": "#ae3836",
+    "trim": "#c89569",
+    "skin": "#e8b58b",
+    "head": 3,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 3,
+    "stitch": [
+      4,
+      0,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#fac757",
+    "grade": "legendary",
+    "line": "盾陣不退，我先擋下這一步。",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-54",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 13,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#363672",
+    "trim": "#83d9d0",
+    "skin": "#e8b58b",
+    "head": 3,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 0,
+    "stitch": [
+      5,
+      0,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#fce19f",
+    "grade": "legendary",
+    "line": "「聽見迅猛的誓言嗎？阿基里斯已至，密爾彌冬重刺即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-55",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 14,
+    "weapon": "banner",
+    "weaponName": "白鳶聖旗",
+    "armor": "#4b78a8",
+    "trim": "#ddd8bf",
+    "skin": "#d9ae8a",
+    "head": 0,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 4,
+    "stitch": [
+      6,
+      0,
+      1
+    ],
+    "scale": 1.11,
+    "aura": "#e0c886",
+    "grade": "legendary",
+    "line": "循著白旗，絕望也有出口。",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-56",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 15,
+    "weapon": "cleaver",
+    "weaponName": "王誓之劍",
+    "armor": "#51719d",
+    "trim": "#e4b763",
+    "skin": "#9c6d56",
+    "head": 7,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 1,
+    "stitch": [
+      0,
+      1,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#e3cb7f",
+    "grade": "legendary",
+    "line": "願此劍為守誓的人開路。",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-57",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 16,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#742839",
+    "trim": "#c89569",
+    "skin": "#d9ae8a",
+    "head": 7,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 5,
+    "stitch": [
+      1,
+      1,
+      1
+    ],
+    "scale": 1.01,
+    "aura": "#e6ce79",
+    "grade": "legendary",
+    "line": "「湖誓未央。蘭斯洛特應召，以湖騎突進為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-58",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 17,
+    "weapon": "axe",
+    "weaponName": "長柄戰斧",
+    "armor": "#366079",
+    "trim": "#83d9d0",
+    "skin": "#9c6d56",
+    "head": 2,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 2,
+    "stitch": [
+      2,
+      1,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#e9d172",
+    "grade": "legendary",
+    "line": "「聽見雙翼的誓言嗎？漢尼拔已至，坎尼合圍即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-59",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 18,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#462a88",
+    "trim": "#d099ba",
+    "skin": "#9c6d56",
+    "head": 4,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 6,
+    "stitch": [
+      3,
+      1,
+      1
+    ],
+    "scale": 1.11,
+    "aura": "#6becdf",
+    "grade": "heroic",
+    "line": "「拉格納在此。以元素護陣，以拉格納・引雷破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-60",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-02.webp",
+    "row": 19,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#893e91",
+    "trim": "#c89569",
+    "skin": "#d9ae8a",
+    "head": 5,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 3,
+    "stitch": [
+      4,
+      1,
+      1
+    ],
+    "scale": 0.96,
+    "aura": "#649dee",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。赫拉克勒斯將以赫拉克勒斯・回春印證續戰。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-61",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 0,
+    "weapon": "staff",
+    "weaponName": "符文法杖",
+    "armor": "#3e4696",
+    "trim": "#e4b763",
+    "skin": "#c38e6f",
+    "head": 2,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 0,
+    "stitch": [
+      5,
+      1,
+      1
+    ],
+    "scale": 1.01,
+    "aura": "#5df1c0",
+    "grade": "heroic",
+    "line": "「鼓舞未央。奧德修斯應召，以奧德修斯・破邪為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-62",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 1,
+    "weapon": "daggers",
+    "weaponName": "成對短刃",
+    "armor": "#594c9d",
+    "trim": "#ddd8bf",
+    "skin": "#d9ae8a",
+    "head": 4,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 4,
+    "stitch": [
+      6,
+      1,
+      1
+    ],
+    "scale": 1.06,
+    "aura": "#55f3f4",
+    "grade": "heroic",
+    "line": "「聽見奇襲的誓言嗎？赫克托耳已至，赫克托耳・影擊即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-63",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 2,
+    "weapon": "spear",
+    "weaponName": "刻印長矛",
+    "armor": "#257366",
+    "trim": "#d099ba",
+    "skin": "#9c6d56",
+    "head": 2,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 1,
+    "stitch": [
+      0,
+      2,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#b2f79c",
+    "grade": "heroic",
+    "line": "「珀爾修斯在此。以攻勢護陣，以珀爾修斯・崩城破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-64",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 3,
+    "weapon": "relic",
+    "weaponName": "咒火祭器",
+    "armor": "#832a80",
+    "trim": "#e4b763",
+    "skin": "#c38e6f",
+    "head": 7,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 5,
+    "stitch": [
+      1,
+      2,
+      1
+    ],
+    "scale": 0.96,
+    "aura": "#9795fa",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。忒修斯將以忒修斯・蝕陣印證牽制。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-65",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 4,
+    "weapon": "gun",
+    "weaponName": "鍊成火銃",
+    "armor": "#5b3999",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 0,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 2,
+    "stitch": [
+      2,
+      2,
+      1
+    ],
+    "scale": 1.01,
+    "aura": "#8dcdfc",
+    "grade": "heroic",
+    "line": "「兵法未央。阿塔蘭塔應召，以阿塔蘭塔・震火為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-66",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 5,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#882a6f",
+    "trim": "#ddd8bf",
+    "skin": "#d9ae8a",
+    "head": 3,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 6,
+    "stitch": [
+      3,
+      2,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#a276e0",
+    "grade": "heroic",
+    "line": "「聽見突擊的誓言嗎？俄耳甫斯已至，俄耳甫斯・破陣即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-67",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 6,
+    "weapon": "spear",
+    "weaponName": "刻印長矛",
+    "armor": "#2d7457",
+    "trim": "#ddd8bf",
+    "skin": "#d9ae8a",
+    "head": 4,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 3,
+    "stitch": [
+      4,
+      2,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#85e36f",
+    "grade": "heroic",
+    "line": "「美狄亞在此。以護持護陣，以美狄亞・鐵壁破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-68",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 7,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#359484",
+    "trim": "#e4b763",
+    "skin": "#d9ae8a",
+    "head": 7,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 0,
+    "stitch": [
+      5,
+      2,
+      1
+    ],
+    "scale": 0.96,
+    "aura": "#69e679",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。狄奧墨得斯將以狄奧墨得斯・疾襲印證行軍。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-69",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 8,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#2f3a7d",
+    "trim": "#83d9d0",
+    "skin": "#e8b58b",
+    "head": 5,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 4,
+    "stitch": [
+      6,
+      2,
+      1
+    ],
+    "scale": 1.01,
+    "aura": "#62c8e9",
+    "grade": "heroic",
+    "line": "「精準未央。貝奧武夫應召，以貝奧武夫・穿雲為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-70",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 9,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#32744e",
+    "trim": "#83d9d0",
+    "skin": "#e8b58b",
+    "head": 7,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 1,
+    "stitch": [
+      0,
+      3,
+      1
+    ],
+    "scale": 1.06,
+    "aura": "#6bec5b",
+    "grade": "heroic",
+    "line": "「聽見元素的誓言嗎？齊格弗里德已至，齊格弗里德・引雷即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-71",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 10,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#984c7d",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 3,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 5,
+    "stitch": [
+      1,
+      3,
+      1
+    ],
+    "scale": 1.11,
+    "aura": "#de53ee",
+    "grade": "heroic",
+    "line": "「布倫希爾德在此。以續戰護陣，以布倫希爾德・回春破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-72",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 11,
+    "weapon": "staff",
+    "weaponName": "符文法杖",
+    "armor": "#36a09a",
+    "trim": "#ddd8bf",
+    "skin": "#c38e6f",
+    "head": 0,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 2,
+    "stitch": [
+      2,
+      3,
+      1
+    ],
+    "scale": 0.96,
+    "aura": "#98f1ca",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。羅蘭將以羅蘭・破邪印證鼓舞。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-73",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 12,
+    "weapon": "daggers",
+    "weaponName": "成對短刃",
+    "armor": "#633c84",
+    "trim": "#ddd8bf",
+    "skin": "#d9ae8a",
+    "head": 5,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 6,
+    "stitch": [
+      3,
+      3,
+      1
+    ],
+    "scale": 1.01,
+    "aura": "#a891f4",
+    "grade": "heroic",
+    "line": "「奇襲未央。查理曼應召，以查理曼・影擊為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-74",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 13,
+    "weapon": "axe",
+    "weaponName": "長柄戰斧",
+    "armor": "#3c947d",
+    "trim": "#83d9d0",
+    "skin": "#9c6d56",
+    "head": 4,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 3,
+    "stitch": [
+      4,
+      3,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#8af7c2",
+    "grade": "heroic",
+    "line": "「聽見攻勢的誓言嗎？查理・馬特已至，查理・馬特・崩城即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-75",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 14,
+    "weapon": "spear",
+    "weaponName": "刻印長矛",
+    "armor": "#8f2b54",
+    "trim": "#83d9d0",
+    "skin": "#9c6d56",
+    "head": 2,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 0,
+    "stitch": [
+      5,
+      3,
+      1
+    ],
+    "scale": 1.11,
+    "aura": "#fa83c6",
+    "grade": "heroic",
+    "line": "「西庇阿在此。以牽制護陣，以西庇阿・蝕陣破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-76",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 15,
+    "weapon": "gun",
+    "weaponName": "鍊成火銃",
+    "armor": "#56448a",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 3,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 4,
+    "stitch": [
+      6,
+      3,
+      1
+    ],
+    "scale": 0.96,
+    "aura": "#947cfc",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。斯巴達克斯將以斯巴達克斯・震火印證兵法。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-77",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 16,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#437593",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 5,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 1,
+    "stitch": [
+      0,
+      4,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#66b1e0",
+    "grade": "heroic",
+    "line": "「突擊未央。布狄卡應召，以布狄卡・破陣為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-78",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 17,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#35828d",
+    "trim": "#d099ba",
+    "skin": "#d9ae8a",
+    "head": 3,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 5,
+    "stitch": [
+      1,
+      4,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#5fc8e3",
+    "grade": "heroic",
+    "line": "「聽見護持的誓言嗎？維欽托利已至，維欽托利・鐵壁即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-79",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 18,
+    "weapon": "spear",
+    "weaponName": "刻印長矛",
+    "armor": "#2a7755",
+    "trim": "#c89569",
+    "skin": "#9c6d56",
+    "head": 2,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 2,
+    "stitch": [
+      2,
+      4,
+      1
+    ],
+    "scale": 1.11,
+    "aura": "#59e6c0",
+    "grade": "heroic",
+    "line": "「阿提拉在此。以行軍護陣，以阿提拉・疾襲破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-80",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-03.webp",
+    "row": 19,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#394682",
+    "trim": "#e4b763",
+    "skin": "#d9ae8a",
+    "head": 0,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 6,
+    "stitch": [
+      3,
+      4,
+      1
+    ],
+    "scale": 0.96,
+    "aura": "#5c51e9",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。貝利撒留將以貝利撒留・穿雲印證精準。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-81",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 0,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#593f8c",
+    "trim": "#83d9d0",
+    "skin": "#d9ae8a",
+    "head": 2,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 3,
+    "stitch": [
+      4,
+      4,
+      1
+    ],
+    "scale": 1.01,
+    "aura": "#cd94ec",
+    "grade": "heroic",
+    "line": "「元素未央。納爾塞斯應召，以納爾塞斯・引雷為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-82",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 1,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#337d66",
+    "trim": "#ddd8bf",
+    "skin": "#d9ae8a",
+    "head": 4,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 0,
+    "stitch": [
+      5,
+      4,
+      1
+    ],
+    "scale": 1.06,
+    "aura": "#8ee6ee",
+    "grade": "heroic",
+    "line": "「聽見續戰的誓言嗎？巴西爾二世已至，巴西爾二世・回春即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-83",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 2,
+    "weapon": "spear",
+    "weaponName": "刻印長矛",
+    "armor": "#315fa2",
+    "trim": "#ddd8bf",
+    "skin": "#9c6d56",
+    "head": 0,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 4,
+    "stitch": [
+      6,
+      4,
+      1
+    ],
+    "scale": 1.11,
+    "aura": "#8f87f1",
+    "grade": "heroic",
+    "line": "「艾爾熙德在此。以鼓舞護陣，以艾爾熙德・破邪破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-84",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 3,
+    "weapon": "daggers",
+    "weaponName": "成對短刃",
+    "armor": "#39479c",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 5,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 1,
+    "stitch": [
+      0,
+      5,
+      1
+    ],
+    "scale": 0.96,
+    "aura": "#af80f4",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。理查一世將以理查一世・影擊印證奇襲。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-85",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 4,
+    "weapon": "axe",
+    "weaponName": "長柄戰斧",
+    "armor": "#352b75",
+    "trim": "#ddd8bf",
+    "skin": "#e8b58b",
+    "head": 2,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 5,
+    "stitch": [
+      1,
+      5,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#da79f7",
+    "grade": "heroic",
+    "line": "「攻勢未央。威廉・華勒斯應召，以威廉・華勒斯・崩城為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-86",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 5,
+    "weapon": "relic",
+    "weaponName": "咒火祭器",
+    "armor": "#408f64",
+    "trim": "#c89569",
+    "skin": "#c38e6f",
+    "head": 2,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 2,
+    "stitch": [
+      2,
+      5,
+      1
+    ],
+    "scale": 1.06,
+    "aura": "#72e4fa",
+    "grade": "heroic",
+    "line": "「聽見牽制的誓言嗎？羅伯特・布魯斯已至，羅伯特・布魯斯・蝕陣即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-87",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 6,
+    "weapon": "spear",
+    "weaponName": "刻印長矛",
+    "armor": "#3c4781",
+    "trim": "#e4b763",
+    "skin": "#c38e6f",
+    "head": 0,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 6,
+    "stitch": [
+      3,
+      5,
+      1
+    ],
+    "scale": 1.11,
+    "aura": "#c66afc",
+    "grade": "heroic",
+    "line": "「諾曼第威廉在此。以兵法護陣，以諾曼第威廉・震火破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-88",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 7,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#72378a",
+    "trim": "#83d9d0",
+    "skin": "#9c6d56",
+    "head": 0,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 3,
+    "stitch": [
+      4,
+      5,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#e05692",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。哈拉爾三世將以哈拉爾三世・破陣印證突擊。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-89",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 8,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#49739e",
+    "trim": "#e4b763",
+    "skin": "#c38e6f",
+    "head": 4,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 0,
+    "stitch": [
+      5,
+      5,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#9250e3",
+    "grade": "heroic",
+    "line": "「護持未央。埃吉爾應召，以埃吉爾・鐵壁為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-90",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 9,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#573791",
+    "trim": "#d099ba",
+    "skin": "#9c6d56",
+    "head": 4,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 4,
+    "stitch": [
+      6,
+      5,
+      1
+    ],
+    "scale": 1.06,
+    "aura": "#e691c6",
+    "grade": "heroic",
+    "line": "「聽見行軍的誓言嗎？埃里克紅鬍子已至，埃里克紅鬍子・疾襲即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-91",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 10,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#2b4188",
+    "trim": "#e4b763",
+    "skin": "#e8b58b",
+    "head": 4,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 1,
+    "stitch": [
+      0,
+      6,
+      1
+    ],
+    "scale": 1.11,
+    "aura": "#dc8be9",
+    "grade": "heroic",
+    "line": "「列夫・艾瑞克森在此。以精準護陣，以列夫・艾瑞克森・穿雲破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-92",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 11,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#7d3146",
+    "trim": "#ddd8bf",
+    "skin": "#e8b58b",
+    "head": 3,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 5,
+    "stitch": [
+      1,
+      6,
+      1
+    ],
+    "scale": 0.96,
+    "aura": "#ece184",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。阿爾弗雷德大帝將以阿爾弗雷德大帝・引雷印證元素。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-93",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 12,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#8f287f",
+    "trim": "#d099ba",
+    "skin": "#e8b58b",
+    "head": 2,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 2,
+    "stitch": [
+      2,
+      6,
+      1
+    ],
+    "scale": 1.01,
+    "aura": "#eeac7d",
+    "grade": "heroic",
+    "line": "「續戰未央。敖德薩的奧莉加應召，以敖德薩的奧莉加・回春為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-94",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 13,
+    "weapon": "staff",
+    "weaponName": "符文法杖",
+    "armor": "#4a2d90",
+    "trim": "#c89569",
+    "skin": "#9c6d56",
+    "head": 4,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 6,
+    "stitch": [
+      3,
+      6,
+      1
+    ],
+    "scale": 1.06,
+    "aura": "#f176a4",
+    "grade": "heroic",
+    "line": "「聽見鼓舞的誓言嗎？斯維亞托斯拉夫已至，斯維亞托斯拉夫・破邪即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-95",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 14,
+    "weapon": "spear",
+    "weaponName": "刻印長矛",
+    "armor": "#443c7a",
+    "trim": "#ddd8bf",
+    "skin": "#d9ae8a",
+    "head": 0,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 3,
+    "stitch": [
+      4,
+      6,
+      1
+    ],
+    "scale": 1.11,
+    "aura": "#f46fae",
+    "grade": "heroic",
+    "line": "「亞歷山大・涅夫斯基在此。以奇襲護陣，以亞歷山大・涅夫斯基・影擊破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-96",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 15,
+    "weapon": "axe",
+    "weaponName": "長柄戰斧",
+    "armor": "#287052",
+    "trim": "#83d9d0",
+    "skin": "#d9ae8a",
+    "head": 3,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 0,
+    "stitch": [
+      5,
+      6,
+      1
+    ],
+    "scale": 1.25,
+    "aura": "#7268f7",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。西吉斯蒙德三世將以西吉斯蒙德三世・崩城印證攻勢。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-97",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 16,
+    "weapon": "relic",
+    "weaponName": "咒火祭器",
+    "armor": "#7a2561",
+    "trim": "#c89569",
+    "skin": "#c38e6f",
+    "head": 2,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 4,
+    "stitch": [
+      6,
+      6,
+      1
+    ],
+    "scale": 1.01,
+    "aura": "#fae460",
+    "grade": "heroic",
+    "line": "「牽制未央。揚・傑式卡應召，以揚・傑式卡・蝕陣為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-98",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 17,
+    "weapon": "gun",
+    "weaponName": "鍊成火銃",
+    "armor": "#593578",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 7,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 1,
+    "stitch": [
+      0,
+      0,
+      2
+    ],
+    "scale": 1.06,
+    "aura": "#fc7658",
+    "grade": "heroic",
+    "line": "「聽見兵法的誓言嗎？馬加什一世已至，馬加什一世・震火即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-99",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 18,
+    "weapon": "spear",
+    "weaponName": "刻印長矛",
+    "armor": "#58349c",
+    "trim": "#e4b763",
+    "skin": "#c38e6f",
+    "head": 3,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 5,
+    "stitch": [
+      1,
+      0,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#e0938d",
+    "grade": "heroic",
+    "line": "「米洛什・奧比利奇在此。以突擊護陣，以米洛什・奧比利奇・破陣破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-100",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-04.webp",
+    "row": 19,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#5b348d",
+    "trim": "#c89569",
+    "skin": "#e8b58b",
+    "head": 2,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 2,
+    "stitch": [
+      2,
+      0,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#e39d87",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。斯坎德培將以斯坎德培・鐵壁印證護持。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-101",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 0,
+    "weapon": "club",
+    "weaponName": "日紋黑曜鋸刃",
+    "armor": "#208c87",
+    "trim": "#d099ba",
+    "skin": "#e8b58b",
+    "head": 8,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 0,
+    "stitch": [
+      3,
+      0,
+      2
+    ],
+    "scale": 1.01,
+    "aura": "#e6d481",
+    "grade": "legendary",
+    "line": "讓玉羽與太陽見證今日。",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-102",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 1,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#437c3b",
+    "trim": "#c89569",
+    "skin": "#d9ae8a",
+    "head": 7,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 4,
+    "stitch": [
+      4,
+      0,
+      2
+    ],
+    "scale": 1.06,
+    "aura": "#e9d87a",
+    "grade": "legendary",
+    "line": "「聽見曆法的誓言嗎？帕卡爾大帝已至，銘文星落即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-103",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 2,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#307553",
+    "trim": "#83d9d0",
+    "skin": "#9c6d56",
+    "head": 8,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 1,
+    "stitch": [
+      5,
+      0,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#ecdb73",
+    "grade": "legendary",
+    "line": "「阿塔瓦爾帕在此。以高原護陣，以安地斯守垣破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-104",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 3,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#76276b",
+    "trim": "#d099ba",
+    "skin": "#d9ae8a",
+    "head": 8,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 5,
+    "stitch": [
+      6,
+      0,
+      2
+    ],
+    "scale": 0.96,
+    "aura": "#eee06c",
+    "grade": "legendary",
+    "line": "「請舉起你的旗。瘋馬將以草原反擊印證奔馬。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-105",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 4,
+    "weapon": "staff",
+    "weaponName": "符文法杖",
+    "armor": "#27874f",
+    "trim": "#ddd8bf",
+    "skin": "#c38e6f",
+    "head": 0,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 2,
+    "stitch": [
+      0,
+      1,
+      2
+    ],
+    "scale": 1.01,
+    "aura": "#f1a365",
+    "grade": "legendary",
+    "line": "「同心未央。坐牛應召，以部族守望為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-106",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 5,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#2a557c",
+    "trim": "#c89569",
+    "skin": "#c38e6f",
+    "head": 10,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 6,
+    "stitch": [
+      1,
+      1,
+      2
+    ],
+    "scale": 1.06,
+    "aura": "#f4a45e",
+    "grade": "legendary",
+    "line": "「聽見團結的誓言嗎？特庫姆塞已至，聯盟交射即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-107",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 6,
+    "weapon": "staff",
+    "weaponName": "羽蛇星杖",
+    "armor": "#168a76",
+    "trim": "#e4b763",
+    "skin": "#d9ae8a",
+    "head": 8,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 3,
+    "stitch": [
+      2,
+      1,
+      2
+    ],
+    "scale": 1.11,
+    "aura": "#a156f7",
+    "grade": "mythic",
+    "line": "群星挪移，羽蛇乘風而來。",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-108",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 7,
+    "weapon": "gun",
+    "weaponName": "鍊成火銃",
+    "armor": "#4b7032",
+    "trim": "#d099ba",
+    "skin": "#9c6d56",
+    "head": 10,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 0,
+    "stitch": [
+      3,
+      1,
+      2
+    ],
+    "scale": 0.96,
+    "aura": "#a09dfa",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。維齊洛波奇特利將以維齊洛波奇特利・震火印證兵法。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-109",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 8,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#29775a",
+    "trim": "#ddd8bf",
+    "skin": "#9c6d56",
+    "head": 5,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 4,
+    "stitch": [
+      4,
+      1,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#cd96fc",
+    "grade": "mythic",
+    "line": "「突擊未央。伊斯特利爾索奇特爾一世應召，以伊斯特利爾索奇特爾一世・破陣為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-110",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 9,
+    "weapon": "club",
+    "weaponName": "黑曜石戰刃",
+    "armor": "#226e21",
+    "trim": "#ddd8bf",
+    "skin": "#d9ae8a",
+    "head": 8,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 1,
+    "stitch": [
+      5,
+      1,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#b67ee0",
+    "grade": "heroic",
+    "line": "「聽見護持的誓言嗎？內薩瓦爾科約特爾已至，內薩瓦爾科約特爾・鐵壁即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-111",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 10,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#6e3f8f",
+    "trim": "#ddd8bf",
+    "skin": "#e8b58b",
+    "head": 10,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 5,
+    "stitch": [
+      6,
+      1,
+      2
+    ],
+    "scale": 1.11,
+    "aura": "#c8e377",
+    "grade": "heroic",
+    "line": "「伊茲科瓦特爾在此。以行軍護陣，以伊茲科瓦特爾・疾襲破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-112",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 11,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#8b3e95",
+    "trim": "#e4b763",
+    "skin": "#e8b58b",
+    "head": 8,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 2,
+    "stitch": [
+      0,
+      2,
+      2
+    ],
+    "scale": 0.96,
+    "aura": "#9ee671",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。阿維索特爾將以阿維索特爾・穿雲印證精準。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-113",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 12,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#8e3d78",
+    "trim": "#ddd8bf",
+    "skin": "#9c6d56",
+    "head": 7,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 6,
+    "stitch": [
+      1,
+      2,
+      2
+    ],
+    "scale": 1.01,
+    "aura": "#6ae975",
+    "grade": "heroic",
+    "line": "「元素未央。夸烏特莫克應召，以夸烏特莫克・引雷為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-114",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 13,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#40788d",
+    "trim": "#c89569",
+    "skin": "#c38e6f",
+    "head": 7,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 3,
+    "stitch": [
+      2,
+      2,
+      2
+    ],
+    "scale": 1.06,
+    "aura": "#ec7a63",
+    "grade": "heroic",
+    "line": "「聽見續戰的誓言嗎？奎特拉瓦克已至，奎特拉瓦克・回春即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-115",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 14,
+    "weapon": "staff",
+    "weaponName": "符文法杖",
+    "armor": "#2c2b94",
+    "trim": "#ddd8bf",
+    "skin": "#c38e6f",
+    "head": 10,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 0,
+    "stitch": [
+      3,
+      2,
+      2
+    ],
+    "scale": 1.11,
+    "aura": "#eeec5c",
+    "grade": "heroic",
+    "line": "「特拉卡埃萊爾在此。以鼓舞護陣，以特拉卡埃萊爾・破邪破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-116",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 15,
+    "weapon": "daggers",
+    "weaponName": "成對短刃",
+    "armor": "#317663",
+    "trim": "#e4b763",
+    "skin": "#d9ae8a",
+    "head": 8,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 4,
+    "stitch": [
+      4,
+      2,
+      2
+    ],
+    "scale": 0.96,
+    "aura": "#f15477",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。奇馬爾波波卡將以奇馬爾波波卡・影擊印證奇襲。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-117",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 16,
+    "weapon": "axe",
+    "weaponName": "長柄戰斧",
+    "armor": "#4a9243",
+    "trim": "#e4b763",
+    "skin": "#9c6d56",
+    "head": 8,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 1,
+    "stitch": [
+      5,
+      2,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#f49af1",
+    "grade": "heroic",
+    "line": "「攻勢未央。阿卡馬皮奇特利應召，以阿卡馬皮奇特利・崩城為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-118",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 17,
+    "weapon": "club",
+    "weaponName": "黑曜石戰刃",
+    "armor": "#952c7e",
+    "trim": "#e4b763",
+    "skin": "#9c6d56",
+    "head": 7,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 5,
+    "stitch": [
+      6,
+      2,
+      2
+    ],
+    "scale": 1.06,
+    "aura": "#93f7bd",
+    "grade": "heroic",
+    "line": "「聽見牽制的誓言嗎？阿克薩亞卡特爾已至，阿克薩亞卡特爾・蝕陣即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-119",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 18,
+    "weapon": "gun",
+    "weaponName": "鍊成火銃",
+    "armor": "#38a075",
+    "trim": "#c89569",
+    "skin": "#d9ae8a",
+    "head": 7,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 2,
+    "stitch": [
+      0,
+      3,
+      2
+    ],
+    "scale": 1.11,
+    "aura": "#fa8c99",
+    "grade": "heroic",
+    "line": "「蒙特蘇馬一世在此。以兵法護陣，以蒙特蘇馬一世・震火破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-120",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-05.webp",
+    "row": 19,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#3f5481",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 0,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 6,
+    "stitch": [
+      1,
+      3,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#f7fc85",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。蒂索克將以蒂索克・破陣印證突擊。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-121",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 0,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#338340",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 0,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 3,
+    "stitch": [
+      2,
+      3,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#e06e9c",
+    "grade": "heroic",
+    "line": "「護持未央。卡克・蒂利烏應召，以卡克・蒂利烏・鐵壁為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-122",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 1,
+    "weapon": "club",
+    "weaponName": "黑曜石戰刃",
+    "armor": "#643985",
+    "trim": "#d099ba",
+    "skin": "#e8b58b",
+    "head": 8,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 0,
+    "stitch": [
+      3,
+      3,
+      2
+    ],
+    "scale": 1.06,
+    "aura": "#67e372",
+    "grade": "heroic",
+    "line": "「聽見行軍的誓言嗎？盾豹三世已至，盾豹三世・疾襲即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-123",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 2,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#419540",
+    "trim": "#ddd8bf",
+    "skin": "#e8b58b",
+    "head": 8,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 4,
+    "stitch": [
+      4,
+      3,
+      2
+    ],
+    "scale": 1.11,
+    "aura": "#e66198",
+    "grade": "heroic",
+    "line": "「鳥豹四世在此。以精準護陣，以鳥豹四世・穿雲破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-124",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 3,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#489d55",
+    "trim": "#c89569",
+    "skin": "#9c6d56",
+    "head": 8,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 1,
+    "stitch": [
+      5,
+      3,
+      2
+    ],
+    "scale": 0.96,
+    "aura": "#e95a74",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。卡恩・巴蘭二世將以卡恩・巴蘭二世・引雷印證元素。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-125",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 4,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#4b8425",
+    "trim": "#ddd8bf",
+    "skin": "#9c6d56",
+    "head": 5,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 5,
+    "stitch": [
+      6,
+      3,
+      2
+    ],
+    "scale": 1.01,
+    "aura": "#ec52b7",
+    "grade": "heroic",
+    "line": "「續戰未央。煙美洲豹應召，以煙美洲豹・回春為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-126",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 5,
+    "weapon": "club",
+    "weaponName": "黑曜石戰刃",
+    "armor": "#3a874f",
+    "trim": "#d099ba",
+    "skin": "#d9ae8a",
+    "head": 8,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 2,
+    "stitch": [
+      0,
+      4,
+      2
+    ],
+    "scale": 1.06,
+    "aura": "#ee9f96",
+    "grade": "heroic",
+    "line": "「聽見鼓舞的誓言嗎？六天女士已至，六天女士・破邪即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-127",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 6,
+    "weapon": "daggers",
+    "weaponName": "成對短刃",
+    "armor": "#333178",
+    "trim": "#ddd8bf",
+    "skin": "#c38e6f",
+    "head": 8,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 6,
+    "stitch": [
+      1,
+      4,
+      2
+    ],
+    "scale": 1.11,
+    "aura": "#95f190",
+    "grade": "heroic",
+    "line": "「瓦克薩克拉洪・烏巴赫・卡威爾在此。以奇襲護陣，以瓦克薩克拉洪・烏巴赫・卡威爾・影擊破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-128",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 7,
+    "weapon": "axe",
+    "weaponName": "長柄戰斧",
+    "armor": "#4256a1",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 8,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 3,
+    "stitch": [
+      2,
+      4,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#a1f489",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。瓦克・查納・卡威爾將以瓦克・查納・卡威爾・崩城印證攻勢。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-129",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 8,
+    "weapon": "relic",
+    "weaponName": "咒火祭器",
+    "armor": "#352f95",
+    "trim": "#ddd8bf",
+    "skin": "#e8b58b",
+    "head": 10,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 0,
+    "stitch": [
+      3,
+      4,
+      2
+    ],
+    "scale": 1.01,
+    "aura": "#82f78f",
+    "grade": "heroic",
+    "line": "「牽制未央。尤克諾姆・琴二世應召，以尤克諾姆・琴二世・蝕陣為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-130",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 9,
+    "weapon": "club",
+    "weaponName": "黑曜石戰刃",
+    "armor": "#2b6773",
+    "trim": "#83d9d0",
+    "skin": "#9c6d56",
+    "head": 0,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 4,
+    "stitch": [
+      4,
+      4,
+      2
+    ],
+    "scale": 1.06,
+    "aura": "#d3fa7a",
+    "grade": "heroic",
+    "line": "「聽見兵法的誓言嗎？帕查庫特克已至，帕查庫特克・震火即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-131",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 10,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#4c4e9f",
+    "trim": "#c89569",
+    "skin": "#e8b58b",
+    "head": 5,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 1,
+    "stitch": [
+      5,
+      4,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#73fc8f",
+    "grade": "heroic",
+    "line": "「圖帕克・印卡・尤潘基在此。以突擊護陣，以圖帕克・印卡・尤潘基・破陣破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-132",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 11,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#267570",
+    "trim": "#e4b763",
+    "skin": "#e8b58b",
+    "head": 10,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 5,
+    "stitch": [
+      6,
+      4,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#c3e05e",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。瓦伊納・卡帕克將以瓦伊納・卡帕克・鐵壁印證護持。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-133",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 12,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#83329b",
+    "trim": "#c89569",
+    "skin": "#c38e6f",
+    "head": 8,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 2,
+    "stitch": [
+      0,
+      5,
+      2
+    ],
+    "scale": 1.01,
+    "aura": "#57cfe3",
+    "grade": "heroic",
+    "line": "「行軍未央。瓦斯卡爾應召，以瓦斯卡爾・疾襲為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-134",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 13,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#944a9d",
+    "trim": "#ddd8bf",
+    "skin": "#9c6d56",
+    "head": 8,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 6,
+    "stitch": [
+      1,
+      5,
+      2
+    ],
+    "scale": 1.06,
+    "aura": "#51b3e6",
+    "grade": "heroic",
+    "line": "「聽見精準的誓言嗎？曼科・印卡已至，曼科・印卡・穿雲即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-135",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 14,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#8e3899",
+    "trim": "#83d9d0",
+    "skin": "#e8b58b",
+    "head": 10,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 3,
+    "stitch": [
+      2,
+      5,
+      2
+    ],
+    "scale": 1.11,
+    "aura": "#93c5e9",
+    "grade": "heroic",
+    "line": "「魯米尼亞維在此。以元素護陣，以魯米尼亞維・引雷破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-136",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 15,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#235075",
+    "trim": "#ddd8bf",
+    "skin": "#e8b58b",
+    "head": 7,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 0,
+    "stitch": [
+      3,
+      5,
+      2
+    ],
+    "scale": 0.96,
+    "aura": "#8cec91",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。圖帕克・阿馬魯一世將以圖帕克・阿馬魯一世・回春印證續戰。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-137",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 16,
+    "weapon": "staff",
+    "weaponName": "符文法杖",
+    "armor": "#45568d",
+    "trim": "#d099ba",
+    "skin": "#9c6d56",
+    "head": 7,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 4,
+    "stitch": [
+      4,
+      5,
+      2
+    ],
+    "scale": 1.01,
+    "aura": "#86eeb5",
+    "grade": "heroic",
+    "line": "「鼓舞未央。曼科・卡帕克應召，以曼科・卡帕克・破邪為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-138",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 17,
+    "weapon": "club",
+    "weaponName": "黑曜石戰刃",
+    "armor": "#347155",
+    "trim": "#c89569",
+    "skin": "#d9ae8a",
+    "head": 10,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 1,
+    "stitch": [
+      5,
+      5,
+      2
+    ],
+    "scale": 1.06,
+    "aura": "#cff17f",
+    "grade": "heroic",
+    "line": "「聽見奇襲的誓言嗎？瑪瑪・奧克略已至，瑪瑪・奧克略・影擊即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-139",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 18,
+    "weapon": "axe",
+    "weaponName": "長柄戰斧",
+    "armor": "#2a6d71",
+    "trim": "#d099ba",
+    "skin": "#d9ae8a",
+    "head": 0,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 5,
+    "stitch": [
+      6,
+      5,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#83f478",
+    "grade": "heroic",
+    "line": "「勞塔羅在此。以攻勢護陣，以勞塔羅・崩城破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-140",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-06.webp",
+    "row": 19,
+    "weapon": "relic",
+    "weaponName": "咒火祭器",
+    "armor": "#3c995b",
+    "trim": "#ddd8bf",
+    "skin": "#d9ae8a",
+    "head": 0,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 2,
+    "stitch": [
+      0,
+      6,
+      2
+    ],
+    "scale": 0.96,
+    "aura": "#d4f770",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。考波利坎將以考波利坎・蝕陣印證牽制。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-141",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 0,
+    "weapon": "gun",
+    "weaponName": "鍊成火銃",
+    "armor": "#24567a",
+    "trim": "#d099ba",
+    "skin": "#e8b58b",
+    "head": 7,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 6,
+    "stitch": [
+      1,
+      6,
+      2
+    ],
+    "scale": 1.01,
+    "aura": "#69faa5",
+    "grade": "heroic",
+    "line": "「兵法未央。加爾瓦里諾應召，以加爾瓦里諾・震火為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-142",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 1,
+    "weapon": "club",
+    "weaponName": "黑曜石戰刃",
+    "armor": "#3e7e77",
+    "trim": "#d099ba",
+    "skin": "#d9ae8a",
+    "head": 0,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 3,
+    "stitch": [
+      2,
+      6,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#68fc61",
+    "grade": "heroic",
+    "line": "「聽見突擊的誓言嗎？彭蒂亞克已至，彭蒂亞克・破陣即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-143",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 2,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#709a30",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 7,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 0,
+    "stitch": [
+      3,
+      6,
+      2
+    ],
+    "scale": 1.25,
+    "aura": "#e09e4f",
+    "grade": "heroic",
+    "line": "「約瑟夫酋長在此。以護持護陣，以約瑟夫酋長・鐵壁破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-144",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 3,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#247340",
+    "trim": "#c89569",
+    "skin": "#e8b58b",
+    "head": 7,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 4,
+    "stitch": [
+      4,
+      6,
+      2
+    ],
+    "scale": 0.96,
+    "aura": "#b2e38f",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。傑羅尼莫將以傑羅尼莫・疾襲印證行軍。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-145",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 4,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#712f7a",
+    "trim": "#c89569",
+    "skin": "#d9ae8a",
+    "head": 8,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 1,
+    "stitch": [
+      5,
+      6,
+      2
+    ],
+    "scale": 1.01,
+    "aura": "#9b89e6",
+    "grade": "heroic",
+    "line": "「精準未央。科奇斯應召，以科奇斯・穿雲為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-146",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 5,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#7e377e",
+    "trim": "#83d9d0",
+    "skin": "#e8b58b",
+    "head": 10,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 5,
+    "stitch": [
+      6,
+      6,
+      2
+    ],
+    "scale": 1.06,
+    "aura": "#aa82e9",
+    "grade": "heroic",
+    "line": "「聽見元素的誓言嗎？紅雲已至，紅雲・引雷即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-147",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 6,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#2e4579",
+    "trim": "#d099ba",
+    "skin": "#d9ae8a",
+    "head": 8,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 2,
+    "stitch": [
+      0,
+      0,
+      3
+    ],
+    "scale": 1.11,
+    "aura": "#7cd9ec",
+    "grade": "heroic",
+    "line": "「薩卡加維亞在此。以續戰護陣，以薩卡加維亞・回春破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-148",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 7,
+    "weapon": "staff",
+    "weaponName": "符文法杖",
+    "armor": "#384f74",
+    "trim": "#e4b763",
+    "skin": "#d9ae8a",
+    "head": 7,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 6,
+    "stitch": [
+      1,
+      0,
+      3
+    ],
+    "scale": 0.96,
+    "aura": "#75dbee",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。德卡納維達將以德卡納維達・破邪印證鼓舞。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-149",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 8,
+    "weapon": "daggers",
+    "weaponName": "成對短刃",
+    "armor": "#4599a2",
+    "trim": "#c89569",
+    "skin": "#9c6d56",
+    "head": 0,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 3,
+    "stitch": [
+      2,
+      0,
+      3
+    ],
+    "scale": 1.01,
+    "aura": "#6ef1cd",
+    "grade": "heroic",
+    "line": "「奇襲未央。海華沙應召，以海華沙・影擊為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-150",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 9,
+    "weapon": "club",
+    "weaponName": "黑曜石戰刃",
+    "armor": "#459256",
+    "trim": "#c89569",
+    "skin": "#d9ae8a",
+    "head": 10,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 0,
+    "stitch": [
+      3,
+      0,
+      3
+    ],
+    "scale": 1.25,
+    "aura": "#d366f4",
+    "grade": "mythic",
+    "line": "「聽見攻勢的誓言嗎？庫庫爾坎已至，庫庫爾坎・崩城即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-151",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 10,
+    "weapon": "spear",
+    "weaponName": "雙日王矛",
+    "armor": "#2c75a0",
+    "trim": "#ddd8bf",
+    "skin": "#9c6d56",
+    "head": 9,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 5,
+    "stitch": [
+      4,
+      0,
+      3
+    ],
+    "scale": 1.11,
+    "aura": "#f7b05f",
+    "grade": "legendary",
+    "line": "雙日照我王旗，諸陣聽令。",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-152",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 11,
+    "weapon": "relic",
+    "weaponName": "金面鉤杖",
+    "armor": "#17588d",
+    "trim": "#ddd8bf",
+    "skin": "#9c6d56",
+    "head": 9,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 2,
+    "stitch": [
+      5,
+      0,
+      3
+    ],
+    "scale": 0.96,
+    "aura": "#fab157",
+    "grade": "legendary",
+    "line": "金門已啟，古誓重照此地。",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-153",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 12,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#8b2b58",
+    "trim": "#ddd8bf",
+    "skin": "#e8b58b",
+    "head": 8,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 6,
+    "stitch": [
+      6,
+      0,
+      3
+    ],
+    "scale": 1.01,
+    "aura": "#fcd59f",
+    "grade": "legendary",
+    "line": "「寬宥未央。居魯士大帝應召，以波斯王弓為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-154",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 13,
+    "weapon": "axe",
+    "weaponName": "長柄戰斧",
+    "armor": "#442c84",
+    "trim": "#e4b763",
+    "skin": "#d9ae8a",
+    "head": 7,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 3,
+    "stitch": [
+      0,
+      1,
+      3
+    ],
+    "scale": 1.25,
+    "aura": "#a486e0",
+    "grade": "mythic",
+    "line": "「聽見城壁的誓言嗎？吉爾伽美什已至，烏魯克巨擊即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-155",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 14,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#823e80",
+    "trim": "#d099ba",
+    "skin": "#9c6d56",
+    "head": 0,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 0,
+    "stitch": [
+      1,
+      1,
+      3
+    ],
+    "scale": 1.11,
+    "aura": "#e3bd7f",
+    "grade": "legendary",
+    "line": "「薩拉丁在此。以鐵騎護陣，以沙丘迴軍破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-156",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 15,
+    "weapon": "staff",
+    "weaponName": "蓮冠蛇首杖",
+    "armor": "#3151a3",
+    "trim": "#ddd8bf",
+    "skin": "#9c6d56",
+    "head": 10,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 4,
+    "stitch": [
+      2,
+      1,
+      3
+    ],
+    "scale": 0.96,
+    "aura": "#e6bf79",
+    "grade": "legendary",
+    "line": "潮起之時，讓星與王冠同耀。",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-157",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 16,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#3e799d",
+    "trim": "#e4b763",
+    "skin": "#d9ae8a",
+    "head": 9,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 1,
+    "stitch": [
+      3,
+      1,
+      3
+    ],
+    "scale": 1.01,
+    "aura": "#729ee9",
+    "grade": "heroic",
+    "line": "「續戰未央。哈特謝普蘇特應召，以哈特謝普蘇特・回春為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-158",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 17,
+    "weapon": "staff",
+    "weaponName": "符文法杖",
+    "armor": "#817a30",
+    "trim": "#83d9d0",
+    "skin": "#9c6d56",
+    "head": 11,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 5,
+    "stitch": [
+      4,
+      1,
+      3
+    ],
+    "scale": 1.06,
+    "aura": "#ccec6b",
+    "grade": "heroic",
+    "line": "「聽見鼓舞的誓言嗎？圖特摩斯三世已至，圖特摩斯三世・破邪即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-159",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 18,
+    "weapon": "daggers",
+    "weaponName": "成對短刃",
+    "armor": "#7f6a33",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 10,
+    "beard": 1,
+    "fabric": 1,
+    "crest": 2,
+    "stitch": [
+      5,
+      1,
+      3
+    ],
+    "scale": 1.11,
+    "aura": "#ddee64",
+    "grade": "heroic",
+    "line": "「阿赫摩斯一世在此。以奇襲護陣，以阿赫摩斯一世・影擊破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-160",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-07.webp",
+    "row": 19,
+    "weapon": "axe",
+    "weaponName": "長柄戰斧",
+    "armor": "#276988",
+    "trim": "#d099ba",
+    "skin": "#d9ae8a",
+    "head": 7,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 6,
+    "stitch": [
+      6,
+      1,
+      3
+    ],
+    "scale": 1.25,
+    "aura": "#5d7af1",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。塞提一世將以塞提一世・崩城印證攻勢。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-161",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 0,
+    "weapon": "relic",
+    "weaponName": "雙環儀杖",
+    "armor": "#365e71",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 0,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 3,
+    "stitch": [
+      0,
+      2,
+      3
+    ],
+    "scale": 1.01,
+    "aura": "#556af4",
+    "grade": "heroic",
+    "line": "「牽制未央。娜芙蒂蒂應召，以娜芙蒂蒂・蝕陣為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-162",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 1,
+    "weapon": "gun",
+    "weaponName": "鍊成火銃",
+    "armor": "#803d91",
+    "trim": "#c89569",
+    "skin": "#d9ae8a",
+    "head": 7,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 0,
+    "stitch": [
+      1,
+      2,
+      3
+    ],
+    "scale": 1.06,
+    "aura": "#f79cd0",
+    "grade": "heroic",
+    "line": "「聽見兵法的誓言嗎？阿肯那頓已至，阿肯那頓・震火即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-163",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 2,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#2b5f94",
+    "trim": "#e4b763",
+    "skin": "#d9ae8a",
+    "head": 11,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 4,
+    "stitch": [
+      2,
+      2,
+      3
+    ],
+    "scale": 1.25,
+    "aura": "#ab95fa",
+    "grade": "heroic",
+    "line": "「阿蒙霍特普三世在此。以突擊護陣，以阿蒙霍特普三世・破陣破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-164",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 3,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#92449c",
+    "trim": "#c89569",
+    "skin": "#9c6d56",
+    "head": 11,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 1,
+    "stitch": [
+      3,
+      2,
+      3
+    ],
+    "scale": 1.25,
+    "aura": "#fc8db2",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。拉美西斯三世將以拉美西斯三世・鐵壁印證護持。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-165",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 4,
+    "weapon": "relic",
+    "weaponName": "雙環儀杖",
+    "armor": "#934fa0",
+    "trim": "#c89569",
+    "skin": "#d9ae8a",
+    "head": 10,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 5,
+    "stitch": [
+      4,
+      2,
+      3
+    ],
+    "scale": 1.01,
+    "aura": "#e07695",
+    "grade": "heroic",
+    "line": "「行軍未央。納爾邁應召，以納爾邁・疾襲為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-166",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 5,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#414f8f",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 8,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 2,
+    "stitch": [
+      5,
+      2,
+      3
+    ],
+    "scale": 1.06,
+    "aura": "#c86fe3",
+    "grade": "heroic",
+    "line": "「聽見精準的誓言嗎？左塞爾已至，左塞爾・穿雲即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-167",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 6,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#5e3574",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 11,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 6,
+    "stitch": [
+      6,
+      2,
+      3
+    ],
+    "scale": 1.11,
+    "aura": "#e66992",
+    "grade": "heroic",
+    "line": "「伊姆霍特普在此。以元素護陣，以伊姆霍特普・引雷破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-168",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 7,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#803197",
+    "trim": "#d099ba",
+    "skin": "#e8b58b",
+    "head": 9,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 3,
+    "stitch": [
+      0,
+      3,
+      3
+    ],
+    "scale": 0.96,
+    "aura": "#e96272",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。胡夫將以胡夫・回春印證續戰。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-169",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 8,
+    "weapon": "relic",
+    "weaponName": "雙環儀杖",
+    "armor": "#513184",
+    "trim": "#d099ba",
+    "skin": "#d9ae8a",
+    "head": 10,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 0,
+    "stitch": [
+      1,
+      3,
+      3
+    ],
+    "scale": 1.01,
+    "aura": "#ec5b99",
+    "grade": "heroic",
+    "line": "「鼓舞未央。斯尼夫魯應召，以斯尼夫魯・破邪為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-170",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 9,
+    "weapon": "daggers",
+    "weaponName": "成對短刃",
+    "armor": "#9e662d",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 10,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 4,
+    "stitch": [
+      2,
+      3,
+      3
+    ],
+    "scale": 1.06,
+    "aura": "#79ee53",
+    "grade": "heroic",
+    "line": "「聽見奇襲的誓言嗎？佩皮一世已至，佩皮一世・影擊即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-171",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 10,
+    "weapon": "axe",
+    "weaponName": "長柄戰斧",
+    "armor": "#8d4628",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 8,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 1,
+    "stitch": [
+      3,
+      3,
+      3
+    ],
+    "scale": 1.25,
+    "aura": "#b8f198",
+    "grade": "heroic",
+    "line": "「門圖霍特普二世在此。以攻勢護陣，以門圖霍特普二世・崩城破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-172",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 11,
+    "weapon": "relic",
+    "weaponName": "咒火祭器",
+    "armor": "#72542e",
+    "trim": "#d099ba",
+    "skin": "#9c6d56",
+    "head": 8,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 5,
+    "stitch": [
+      4,
+      3,
+      3
+    ],
+    "scale": 0.96,
+    "aura": "#93f491",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。塞努斯雷特三世將以塞努斯雷特三世・蝕陣印證牽制。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-173",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 12,
+    "weapon": "relic",
+    "weaponName": "雙環儀杖",
+    "armor": "#86424f",
+    "trim": "#c89569",
+    "skin": "#c38e6f",
+    "head": 10,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 2,
+    "stitch": [
+      5,
+      3,
+      3
+    ],
+    "scale": 1.01,
+    "aura": "#d6f78a",
+    "grade": "heroic",
+    "line": "「兵法未央。陶二世應召，以陶二世・震火為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-174",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 13,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#4b4da2",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 9,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 6,
+    "stitch": [
+      6,
+      3,
+      3
+    ],
+    "scale": 1.25,
+    "aura": "#fa83b9",
+    "grade": "heroic",
+    "line": "「聽見突擊的誓言嗎？卡摩斯已至，卡摩斯・破陣即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-175",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 14,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#2b5671",
+    "trim": "#d099ba",
+    "skin": "#9c6d56",
+    "head": 0,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 3,
+    "stitch": [
+      0,
+      4,
+      3
+    ],
+    "scale": 1.25,
+    "aura": "#fc7cf7",
+    "grade": "heroic",
+    "line": "「阿蒙尼姆赫特三世在此。以護持護陣，以阿蒙尼姆赫特三世・鐵壁破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-176",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 15,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#447b8c",
+    "trim": "#ddd8bf",
+    "skin": "#d9ae8a",
+    "head": 11,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 0,
+    "stitch": [
+      1,
+      4,
+      3
+    ],
+    "scale": 0.96,
+    "aura": "#dd66e0",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。塔哈爾卡將以塔哈爾卡・疾襲印證行軍。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-177",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 16,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#7a2924",
+    "trim": "#e4b763",
+    "skin": "#9c6d56",
+    "head": 0,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 4,
+    "stitch": [
+      2,
+      4,
+      3
+    ],
+    "scale": 1.01,
+    "aura": "#72e35f",
+    "grade": "heroic",
+    "line": "「精準未央。皮耶應召，以皮耶・穿雲為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-178",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 17,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#8a2b6b",
+    "trim": "#d099ba",
+    "skin": "#e8b58b",
+    "head": 9,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 1,
+    "stitch": [
+      3,
+      4,
+      3
+    ],
+    "scale": 1.06,
+    "aura": "#a959e6",
+    "grade": "mythic",
+    "line": "「聽見元素的誓言嗎？荷魯斯已至，荷魯斯・引雷即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-179",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 18,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#468aa1",
+    "trim": "#83d9d0",
+    "skin": "#e8b58b",
+    "head": 0,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 5,
+    "stitch": [
+      4,
+      4,
+      3
+    ],
+    "scale": 1.11,
+    "aura": "#ac51e9",
+    "grade": "mythic",
+    "line": "「伊西斯在此。以續戰護陣，以伊西斯・回春破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-180",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-08.webp",
+    "row": 19,
+    "weapon": "staff",
+    "weaponName": "符文法杖",
+    "armor": "#907f39",
+    "trim": "#83d9d0",
+    "skin": "#e8b58b",
+    "head": 7,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 2,
+    "stitch": [
+      5,
+      4,
+      3
+    ],
+    "scale": 0.96,
+    "aura": "#cc94ec",
+    "grade": "mythic",
+    "line": "「請舉起你的旗。塞赫麥特將以塞赫麥特・破邪印證鼓舞。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-181",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 0,
+    "weapon": "relic",
+    "weaponName": "雙環儀杖",
+    "armor": "#855828",
+    "trim": "#c89569",
+    "skin": "#d9ae8a",
+    "head": 9,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 6,
+    "stitch": [
+      6,
+      4,
+      3
+    ],
+    "scale": 1.01,
+    "aura": "#ce8eee",
+    "grade": "mythic",
+    "line": "「奇襲未央。巴斯特應召，以巴斯特・影擊為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-182",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 1,
+    "weapon": "staff",
+    "weaponName": "冥衡胡狼杖",
+    "armor": "#573a93",
+    "trim": "#83d9d0",
+    "skin": "#e8b58b",
+    "head": 11,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 3,
+    "stitch": [
+      0,
+      5,
+      3
+    ],
+    "scale": 1.25,
+    "aura": "#d187f1",
+    "grade": "mythic",
+    "line": "入此陣者，先讓天秤稱量。",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-183",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 2,
+    "weapon": "relic",
+    "weaponName": "咒火祭器",
+    "armor": "#892c5a",
+    "trim": "#e4b763",
+    "skin": "#9c6d56",
+    "head": 9,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 0,
+    "stitch": [
+      1,
+      5,
+      3
+    ],
+    "scale": 1.11,
+    "aura": "#d580f4",
+    "grade": "mythic",
+    "line": "「奧西里斯在此。以牽制護陣，以奧西里斯・蝕陣破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-184",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 3,
+    "weapon": "spear",
+    "weaponName": "沙暴分叉矛",
+    "armor": "#aa3d46",
+    "trim": "#83d9d0",
+    "skin": "#d9ae8a",
+    "head": 11,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 4,
+    "stitch": [
+      2,
+      5,
+      3
+    ],
+    "scale": 0.96,
+    "aura": "#d979f7",
+    "grade": "mythic",
+    "line": "沙暴在我身後，誓敵在前。",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-185",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 4,
+    "weapon": "relic",
+    "weaponName": "雙環儀杖",
+    "armor": "#52459f",
+    "trim": "#e4b763",
+    "skin": "#c38e6f",
+    "head": 7,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 1,
+    "stitch": [
+      3,
+      5,
+      3
+    ],
+    "scale": 1.25,
+    "aura": "#de72fa",
+    "grade": "mythic",
+    "line": "「突擊未央。奈芙蒂斯應召，以奈芙蒂斯・破陣為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-186",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 5,
+    "weapon": "shield",
+    "weaponName": "戰盾與直刃",
+    "armor": "#803061",
+    "trim": "#e4b763",
+    "skin": "#9c6d56",
+    "head": 7,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 5,
+    "stitch": [
+      4,
+      5,
+      3
+    ],
+    "scale": 1.25,
+    "aura": "#e46afc",
+    "grade": "mythic",
+    "line": "「聽見護持的誓言嗎？托特已至，托特・鐵壁即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-187",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 6,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#944e39",
+    "trim": "#e4b763",
+    "skin": "#e8b58b",
+    "head": 11,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 2,
+    "stitch": [
+      5,
+      5,
+      3
+    ],
+    "scale": 1.11,
+    "aura": "#56e0c7",
+    "grade": "heroic",
+    "line": "「恩奇都在此。以行軍護陣，以恩奇都・疾襲破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-188",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 7,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#825c35",
+    "trim": "#d099ba",
+    "skin": "#c38e6f",
+    "head": 11,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 6,
+    "stitch": [
+      6,
+      5,
+      3
+    ],
+    "scale": 0.96,
+    "aura": "#8150e3",
+    "grade": "mythic",
+    "line": "「請舉起你的旗。伊南娜將以伊南娜・穿雲印證精準。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-189",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 8,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#8e3866",
+    "trim": "#ddd8bf",
+    "skin": "#c38e6f",
+    "head": 0,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 3,
+    "stitch": [
+      0,
+      6,
+      3
+    ],
+    "scale": 1.01,
+    "aura": "#b091e6",
+    "grade": "mythic",
+    "line": "「元素未央。恩美巴拉格西應召，以恩美巴拉格西・引雷為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-190",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 9,
+    "weapon": "relic",
+    "weaponName": "聖印權杖",
+    "armor": "#3e5e83",
+    "trim": "#c89569",
+    "skin": "#9c6d56",
+    "head": 9,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 0,
+    "stitch": [
+      1,
+      6,
+      3
+    ],
+    "scale": 1.06,
+    "aura": "#e9ac8b",
+    "grade": "heroic",
+    "line": "「聽見續戰的誓言嗎？烏爾納姆已至，烏爾納姆・回春即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-191",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 10,
+    "weapon": "staff",
+    "weaponName": "符文法杖",
+    "armor": "#3c588d",
+    "trim": "#e4b763",
+    "skin": "#c38e6f",
+    "head": 9,
+    "beard": 0,
+    "fabric": 0,
+    "crest": 4,
+    "stitch": [
+      2,
+      6,
+      3
+    ],
+    "scale": 1.11,
+    "aura": "#ecbe84",
+    "grade": "heroic",
+    "line": "「漢摩拉比在此。以鼓舞護陣，以漢摩拉比・破邪破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-192",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 11,
+    "weapon": "daggers",
+    "weaponName": "成對短刃",
+    "armor": "#935f2b",
+    "trim": "#c89569",
+    "skin": "#9c6d56",
+    "head": 8,
+    "beard": 0,
+    "fabric": 2,
+    "crest": 1,
+    "stitch": [
+      3,
+      6,
+      3
+    ],
+    "scale": 0.96,
+    "aura": "#7db8ee",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。薩爾貢將以薩爾貢・影擊印證奇襲。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "hip",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-193",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 12,
+    "weapon": "relic",
+    "weaponName": "雙環儀杖",
+    "armor": "#9d3299",
+    "trim": "#83d9d0",
+    "skin": "#e8b58b",
+    "head": 11,
+    "beard": 0,
+    "fabric": 4,
+    "crest": 5,
+    "stitch": [
+      4,
+      6,
+      3
+    ],
+    "scale": 1.25,
+    "aura": "#76f182",
+    "grade": "heroic",
+    "line": "「攻勢未央。納拉姆辛應召，以納拉姆辛・崩城為你開道。」",
+    "rune": 6,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-194",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 13,
+    "weapon": "relic",
+    "weaponName": "咒火祭器",
+    "armor": "#763730",
+    "trim": "#83d9d0",
+    "skin": "#d9ae8a",
+    "head": 10,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 2,
+    "stitch": [
+      5,
+      6,
+      3
+    ],
+    "scale": 1.06,
+    "aura": "#6fd4f4",
+    "grade": "heroic",
+    "line": "「聽見牽制的誓言嗎？亞述巴尼拔已至，亞述巴尼拔・蝕陣即出。」",
+    "rune": 7,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-195",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 14,
+    "weapon": "gun",
+    "weaponName": "鍊成火銃",
+    "armor": "#4d2e8e",
+    "trim": "#ddd8bf",
+    "skin": "#9c6d56",
+    "head": 10,
+    "beard": 1,
+    "fabric": 3,
+    "crest": 6,
+    "stitch": [
+      6,
+      6,
+      3
+    ],
+    "scale": 1.11,
+    "aura": "#abf768",
+    "grade": "heroic",
+    "line": "「塞米拉米斯在此。以兵法護陣，以塞米拉米斯・震火破敵。」",
+    "rune": 8,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  },
+  {
+    "id": "ancient-196",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 15,
+    "weapon": "cleaver",
+    "weaponName": "闊刃戰刀",
+    "armor": "#7e3d25",
+    "trim": "#e4b763",
+    "skin": "#d9ae8a",
+    "head": 11,
+    "beard": 1,
+    "fabric": 0,
+    "crest": 3,
+    "stitch": [
+      0,
+      0,
+      4
+    ],
+    "scale": 1.25,
+    "aura": "#60a4fa",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。尼布甲尼撒二世將以尼布甲尼撒二世・破陣印證突擊。」",
+    "rune": 9,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.94
+  },
+  {
+    "id": "ancient-197",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 16,
+    "weapon": "relic",
+    "weaponName": "雙環儀杖",
+    "armor": "#7d4433",
+    "trim": "#c89569",
+    "skin": "#c38e6f",
+    "head": 8,
+    "beard": 1,
+    "fabric": 2,
+    "crest": 0,
+    "stitch": [
+      1,
+      0,
+      4
+    ],
+    "scale": 1.25,
+    "aura": "#589afc",
+    "grade": "heroic",
+    "line": "「護持未央。大流士一世應召，以大流士一世・鐵壁為你開道。」",
+    "rune": 10,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.05
+  },
+  {
+    "id": "ancient-198",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 17,
+    "weapon": "spear",
+    "weaponName": "長柄槍",
+    "armor": "#9b654d",
+    "trim": "#83d9d0",
+    "skin": "#c38e6f",
+    "head": 0,
+    "beard": 1,
+    "fabric": 4,
+    "crest": 4,
+    "stitch": [
+      2,
+      0,
+      4
+    ],
+    "scale": 1.06,
+    "aura": "#8da1e0",
+    "grade": "heroic",
+    "line": "「聽見行軍的誓言嗎？薛西斯一世已至，薛西斯一世・疾襲即出。」",
+    "rune": 11,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.15
+  },
+  {
+    "id": "ancient-199",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 18,
+    "weapon": "bow",
+    "weaponName": "複合長弓",
+    "armor": "#2c549c",
+    "trim": "#d099ba",
+    "skin": "#d9ae8a",
+    "head": 8,
+    "beard": 0,
+    "fabric": 1,
+    "crest": 1,
+    "stitch": [
+      3,
+      0,
+      4
+    ],
+    "scale": 1.11,
+    "aura": "#d4e387",
+    "grade": "heroic",
+    "line": "「阿爾達希爾一世在此。以精準護陣，以阿爾達希爾一世・穿雲破敵。」",
+    "rune": 12,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 1.23
+  },
+  {
+    "id": "ancient-200",
+    "sheet": "res://assets/pantheon-native/ancient/atlas-09.webp",
+    "row": 19,
+    "weapon": "staff",
+    "weaponName": "引雷長杖",
+    "armor": "#42548b",
+    "trim": "#ddd8bf",
+    "skin": "#c38e6f",
+    "head": 11,
+    "beard": 0,
+    "fabric": 3,
+    "crest": 5,
+    "stitch": [
+      4,
+      0,
+      4
+    ],
+    "scale": 0.96,
+    "aura": "#c2e681",
+    "grade": "heroic",
+    "line": "「請舉起你的旗。沙普爾一世將以沙普爾一世・引雷印證元素。」",
+    "rune": 5,
+    "weaponSockets": {
+      "sheathed": "back",
+      "drawn": "hand"
+    },
+    "cadence": 0.84
+  }
+]
